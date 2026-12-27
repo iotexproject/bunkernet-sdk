@@ -1,0 +1,7 @@
+bin/
+dist/
+target/
+*.test
+*.out
+committee-seed.json
+.DS_Store
