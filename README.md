@@ -109,6 +109,7 @@ bunkernet-cli register \
 
 - Live Hub Portal & Docs: [https://bunkerpq.ai](https://bunkerpq.ai)
 - Block Explorer (Chain 4691): [https://explorer.bunkerpq.ai](https://explorer.bunkerpq.ai)
+- Hub Chain & Node Runtime (`pqai` branch): [https://github.com/iotexproject/iotex-core/tree/pqai](https://github.com/iotexproject/iotex-core/tree/pqai)
 - Classical ECC PoUW Miner (`BPQ` test gas): [https://github.com/iotexproject/bunkernet-miner](https://github.com/iotexproject/bunkernet-miner)
 
 ## License
